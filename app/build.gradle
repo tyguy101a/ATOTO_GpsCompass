@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.orbitaldelta.gpscompass'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.orbitaldelta.gpscompass'
+        minSdk 23
+        targetSdk 28
+        versionCode 9
+        versionName '1.6-low-speed-resume'
+    }
+}
